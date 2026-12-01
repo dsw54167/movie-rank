@@ -20,12 +20,3 @@ services:
         -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:5005
     depends_on:
       - database
-  movie-rank-frontend:
-    container_name: movie-rank-frontend
-    image: 'vidalson1337/movie-rank-frontend:latest'
-    ports:
-      - "5173:5173"
-    environment:
-      - VITE_BACKEND_URL=http://localhost:8080
-    depends_on:
-      - movie-rank-backend

@@ -6,5 +6,5 @@ import org.springframework.stereotype.Repository;
 @Repository
 public interface MovieReadModelRepository extends JpaRepository<MovieReadModel, Long> {
 
-    boolean existsById(Long id);
+    boolean existsByMovieId(Long movieId);
 }
